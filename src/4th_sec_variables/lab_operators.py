@@ -1,0 +1,28 @@
+# Prueba 1
+x = 0
+x = float(x)
+
+# Calcula la expresión
+y = 3 * x ** 3 - 2 * x ** 2 + 3 * x - 1
+
+print("x =", x, "| y =", y)
+
+
+# Prueba 2
+x = 1
+x = float(x)
+
+# Calcula la expresión
+y = 3 * x ** 3 - 2 * x ** 2 + 3 * x - 1
+
+print("x =", x, "| y =", y)
+
+
+# Prueba 3
+x = -1
+x = float(x)
+
+# Calcula la expresión
+y = 3 * x ** 3 - 2 * x ** 2 + 3 * x - 1
+
+print("x =", x, "| y =", y)
